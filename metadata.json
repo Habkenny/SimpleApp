@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Pulse AI Life Hub",
+  "description": "A sophisticated AI-powered personal assistant providing daily briefings, visual analysis, and real-time news grounding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
